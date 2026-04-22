@@ -1,0 +1,143 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    text-align: center;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    background: rgba(0,0,0,0.3);
+    backdrop-filter: blur(10px);
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* NAV HOVER LINE */
+nav a::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #ffd369;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+nav a:hover {
+    color: #ffd369;
+}
+
+/* HEADER */
+header {
+    padding: 120px 20px;
+}
+
+header h1 {
+    font-size: 45px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #ffd369, #ff9f43);
+    color: black;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
+/* SECTION */
+section {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+/* CONTACT BOX */
+.contact-box {
+    background: rgba(255,255,255,0.15);
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+/* PROJECT */
+.project {
+    background: rgba(255,255,255,0.2);
+    padding: 15px;
+    margin: 15px;
+    border-radius: 15px;
+}
+
+/* FORM */
+input, textarea {
+    width: 80%;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    margin: 10px;
+    outline: none;
+}
+
+/* INPUT FOCUS EFFECT */
+input:focus, textarea:focus {
+    box-shadow: 0 0 10px #ffd369;
+}
+
+/* BUTTON */
+button {
+    padding: 12px 30px;
+    border-radius: 30px;
+    border: none;
+    background: linear-gradient(45deg, #ffd369, #ff9f43);
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+/* FOOTER */
+footer {
+    margin: 30px;
+    opacity: 0.7;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    }
+}
